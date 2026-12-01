@@ -6,6 +6,7 @@ I'm slowly working my way through all the AoC puzzles starting from 2015. My goa
 
 ## Events
 
+* [AoC 2026](src/main/kotlin/lacar/junilu/aoc2026/README.md) - 0/24 &#11088;
 * [AoC 2025](src/main/kotlin/lacar/junilu/aoc2025/README.md) - 19/24 &#11088;
 * [AoC 2024](src/main/kotlin/lacar/junilu/aoc2024/README.md) - 8/50 &#11088;
 * [AoC 2023](src/main/kotlin/lacar/junilu/aoc2023/README.md) - 18/50 &#11088;
@@ -68,6 +69,7 @@ I've learned quite a few lessons since I started studying Kotlin by solving AoC 
 
 * [Todd Ginsberg](https://github.com/tginsberg) - I saw some posts from Todd on Reddit and the Kotlin programs he writes are generally very clear and elegant.
 * [Andrew Pickett](https://github.com/andrewpickett) - I know Andrew from work at JPMorganChase. He's a beast. As far as I can tell, he has earned all the stars in every AoC event. He's is a beast. He does his solutions in Python but they are still good examples to learn from.
+* [Marcin Wisniowski](https://github.com/Nohus) - Marcin is a developer at Chase. He also uses Kotlin for his AoC solutions.
 * Stephan van Hulst - Stephan is a fellow moderator at [CodeRanch](https://coderanch.com). He's an excellent programmer. He always has good takes on problems and how they might be solved in Kotlin or whatever language he's using at the moment.
 * Other folks who hang out in the [Programming Diversions forum at CodeRanch.com](https://coderanch.com/f/71/Programming): Liutauras Vilda, Tim Cooke, Mike Simmons, Piet Souris, and others who have provided feedback, insights, and inspiration.
 * _(more to follow)_

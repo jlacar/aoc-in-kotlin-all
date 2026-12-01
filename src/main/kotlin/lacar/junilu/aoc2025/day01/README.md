@@ -4,9 +4,15 @@ Puzzle Page: https://adventofcode.com/2025/day/1
 
 Code: [solution](Day01.kt) | [test](../../../../../../test/kotlin/lacar/junilu/aoc2025/day01/Day01Test.kt)
 
-## Overview
+## Analysis
 
-This problem involves a circular list of consecutive numbers and calculating wrapping indices. These are framed in the context of a safe with a circular dial and a fixed number of positions (0 to 99), with the numbers increasing as we go clockwise around the dial.
+This problem revolves around (pun intended) a circular list of consecutive numbers and calculating indices with wrapping. 
+
+I was a little confused at first because the combination dial described in the problem is different from the kind of dial I'm familiar with on my home safe. 
+
+On my home safe, the numbers are on the dial itself and the pointer is fixed, hence, turning the dial to the left (counterclockwise) moves higher numbers to the pointer. Turning the dial to the right (clockwise) moves lower numbers to the pointer. 
+
+On the other hand, this problem describes a dial with only a pointer on it and numbers on a ring around the dial, with 0 at the top and increasing numbers as you go clockwise, hence turning the dial to the left points to lower numbers and turning it to the right points to higher numbers.
 
 ## Parsing the input
 

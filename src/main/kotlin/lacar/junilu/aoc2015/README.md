@@ -6,7 +6,7 @@ I'm solving these in 2024 to get ready for this year's event. I had the most dif
 
 Here are my notes on each of the puzzles and their solutions:
 
-* &#11088;&#11088; [Day 1](day01/.)
+* &#11088;&#11088; [Day 1 - Not Quite Lisp](day01/.)
 * &#11088;&#11088; [Day 2](day02/.)
 * &#11088;&#11088; [Day 3](day03/.)
 * &#11088;&#11088; [Day 4](day04/.)
@@ -34,7 +34,7 @@ Here are my notes on each of the puzzles and their solutions:
 
 ## Utilities 
 
-A few of the problems required calculating permutations and combinations. I found [implementation of permutations and combinations that were workable](https://inventwithpython.com/recursion/chapter6.html) written in Python. Converting to Kotlin was fairly straightforward. 
+A few of the problems required calculating permutations and combinations. I found a [Python implementation of permutations and combinations that were workable](https://inventwithpython.com/recursion/chapter6.html) and converting it to Kotlin was fairly straightforward. 
 
 This is the stripped-down Python code for permutations, without the original print statements:
 

@@ -6,13 +6,17 @@ Code: [solution](./Day01.kt) | [tests](../../../../../../test/kotlin/lacar/junil
 
 # Parsing the Input
 
-The puzzle input is a series of parentheses, each one representing a direction:  "`(`" means go up one floor, and "`)`" means go down one floor. Santa always starts at floor `0`.
+The puzzle input is a series of parentheses representing the vertical directions to go. An open parenthesis, '`(`', means go up one floor, while a closed parenthesis, '`)`', means go down one floor. The start floor is always `0`.
 
-To make the code more readable, I created an `isUp()` extension function on `Char`.
+The usual approach to avoid hard-coded values and making code more readable is to use symbolic constants to represent the directions. For example, you could define `UP` and `DOWN` constants like this:
 
 ```kotlin
-    private fun Char.isUp() = this == '('
+private val UP = '('
+private val DOWN = ')'
 ```
+
+Kotlin gives us another option by way of extension functions. I find this approach more expressive. The idea I want express in code could be phrased this way: "If the direction is up, increase the floor by one, otherwise decrease it by one."
+
 
 # Part 1
 

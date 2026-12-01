@@ -18,14 +18,18 @@ Progress and links:
 * &#11088;&#x2615; [Day 10](day10/.)
 * &#11088;&#x2615; Day 11
 * &#x2603;&#x26D4; Day 12
-                 
+
 **_Legend_:**
-* &#11088; - Solved
-* &#x1F6E0; - Working on it
-* &#x2615; - Pondering...
-* &#x2603; - Chillin'
-* &#x26D4; - Not yet accessible
-* &#x2606; - Punted (AI-assisted)
+
+|   Symbol| Meaning   |
+|:---:|---|
+| &#11088; | Solved |
+| &#x1F6E0;| Working on it |
+| &#x2615;   | Pondering... |
+| &#x2603; | Chillin' |
+| &#x26D4; | Not yet accessible |
+| &#x2606; | Punted (AI-assisted) |
+
 
 ## Reflections
 
