@@ -6,7 +6,7 @@ I'm slowly working my way through all the AoC puzzles starting from 2015. My goa
 
 ## Events
 
-* [AoC 2026](src/main/kotlin/lacar/junilu/aoc2026/README.md) - 0/24 &#11088;
+* [AoC 2026](src/main/kotlin/lacar/junilu/aoc2026/README.md) - 2/24 &#11088;
 * [AoC 2025](src/main/kotlin/lacar/junilu/aoc2025/README.md) - 19/24 &#11088;
 * [AoC 2024](src/main/kotlin/lacar/junilu/aoc2024/README.md) - 8/50 &#11088;
 * [AoC 2023](src/main/kotlin/lacar/junilu/aoc2023/README.md) - 18/50 &#11088;
