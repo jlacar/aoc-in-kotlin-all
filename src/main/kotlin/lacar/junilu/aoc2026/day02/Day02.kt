@@ -2,19 +2,14 @@ package lacar.junilu.aoc2026.day02
 
 class Day02(val program: String) {
 
-    fun traveled(): Int {
-        return totalDistance(program)
-    }
+    fun traveled() = totalDistance(program)
 
-    fun maxTraveled(): Int {
-        val maximizedProgram = program
+    fun maxTraveled() = totalDistance(
+        program
             .toCharArray()
             .sortedBy { distance('r', it) }
             .joinToString("")
-            .reversed()
-
-        return totalDistance(maximizedProgram)
-    }
+            .reversed())
 
     private fun distance(start: Char, end: Char): Int {
         val waypoints = "roygbvroygbv"
