@@ -7,9 +7,8 @@ class Day02(val program: String) {
     fun maxTraveled() = totalDistance(
         program
             .toCharArray()
-            .sortedBy { distance('r', it) }
-            .joinToString("")
-            .reversed())
+            .sortedByDescending { distance('r', it) }
+            .joinToString(""))
 
     private fun distance(start: Char, end: Char): Int {
         val waypoints = "roygbvroygbv"
