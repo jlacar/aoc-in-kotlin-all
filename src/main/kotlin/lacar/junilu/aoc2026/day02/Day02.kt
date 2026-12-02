@@ -16,7 +16,7 @@ class Day02(val program: String) {
         return dist(maximizedProgram)
     }
 
-    fun distance(from: Char, to: Char): Int {
+    private fun distance(from: Char, to: Char): Int {
         val waypoints = "roygbvroygbv"
         return waypoints.drop(waypoints.indexOf(from) + 1).indexOf(to) + 1
     }
