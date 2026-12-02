@@ -6,8 +6,8 @@ import org.junit.jupiter.api.Test
 import org.junit.jupiter.params.ParameterizedTest
 import org.junit.jupiter.params.provider.CsvSource
 
-@DisplayName("The units() extension functions")
-class DisplayNumberUnitsTest {
+@DisplayName("Tests for units() extension function")
+class NumberUnitsTest {
 
     @ParameterizedTest
     @CsvSource(useHeadersInDisplayName = true, textBlock =
