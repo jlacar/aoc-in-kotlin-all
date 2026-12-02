@@ -6,9 +6,9 @@ import io.kotest.matchers.shouldBe
 import lacar.junilu.readPuzzleText
 
 class Day02FunSpec : FunSpec({
-    val gitHubInput = Day02(readPuzzleText("aoc2026/day02-gh"))
-
     context("Solutions") {
+        val gitHubInput = Day02(readPuzzleText("aoc2026/day02-gh"))
+
         test("Part 1") {
             gitHubInput.traveled() shouldBe 3225
         }
