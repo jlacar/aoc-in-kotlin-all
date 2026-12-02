@@ -5,7 +5,6 @@ import io.kotest.matchers.shouldBe
 import lacar.junilu.product
 import lacar.junilu.readPuzzleText
 
-
 class Day01FunSpec : FunSpec({
     val gitHubInput = Day01.using(readPuzzleText("aoc2026/day01-gh"))
 
