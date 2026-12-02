@@ -2,22 +2,22 @@ package lacar.junilu.common
 
 // Extension functions to append units to numbers
 
-fun Int.units(singular: String, plural: String = "+s") =
+fun Int.units(singularForm: String, pluralForm: String = "+s") =
     when (this) {
-        1 -> "$this $singular"
-        else -> plural("$this", singular, plural)
+        1 -> "$this $singularForm"
+        else -> "$this ${pluralize(singularForm, pluralForm)}"
     }
 
-fun Long.units(singular: String, plural: String = "") =
+fun Long.units(singularForm: String, pluralForm: String = "+s") =
     when (this) {
-        1L -> "$this $singular"
-        else -> plural("$this", singular, plural)
+        1L -> "$this $singularForm"
+        else -> "$this ${pluralize(singularForm, pluralForm)}"
     }
 
-private fun plural(value: String, singular: String, plural: String) =
+private fun pluralize(singularForm: String, pluralForm: String) =
     when {
-        plural == "*" -> "$value $singular"
-        plural.startsWith("+") -> "$value ${singular}${plural.drop(1)}"
-        plural.startsWith("-") -> "$value ${singular.dropLast(1)}${plural.drop(1)}"
-        else -> "$value $plural"
+        pluralForm == "*" -> singularForm
+        pluralForm.startsWith("+") -> "${singularForm}${pluralForm.drop(1)}"
+        pluralForm.startsWith("-") -> "${singularForm.dropLast(1)}${pluralForm.drop(1)}"
+        else -> pluralForm
     }
