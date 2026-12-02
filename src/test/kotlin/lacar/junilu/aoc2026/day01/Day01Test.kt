@@ -1,6 +1,5 @@
 package lacar.junilu.aoc2026.day01
 
-import lacar.junilu.common.findInts
 import lacar.junilu.product
 import lacar.junilu.readPuzzleText
 import org.junit.jupiter.api.Assertions.*
@@ -44,12 +43,12 @@ class Day01Test {
             76""")
 
     @Test
-    fun part1Sample() {
+    fun `Part 1 example`() {
         assertEquals(186276, sampleInput.threeMostCommon().product())
     }
 
     @Test
-    fun part2Sample() {
+    fun `Part 2 example`() {
         assertEquals(193050, sampleInput.threeLeastCommon().product())
     }
 }

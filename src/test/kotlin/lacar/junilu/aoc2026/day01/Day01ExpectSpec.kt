@@ -8,10 +8,10 @@ import lacar.junilu.readPuzzleText
 class Day01ExpectSpec : ExpectSpec({
     context("Day 1 solutions") {
         val gitHubInput = Day01.using(readPuzzleText("aoc2026/day01-gh"))
-        expect("Part 1 is correct") {
+        expect("Part 1 solution") {
             gitHubInput.threeMostCommon().product() shouldBe 485695285
         }
-        expect("Part 2 is correct") {
+        expect("Part 2 solution") {
             gitHubInput.threeLeastCommon().product() shouldBe 104035328
         }
     }
@@ -40,11 +40,11 @@ class Day01ExpectSpec : ExpectSpec({
             43
             76""")
 
-        expect("Part 1 matches example") {
+        expect("Part 1 example") {
             sampleInput.threeMostCommon().product() shouldBe 186276
         }
 
-        expect("Part 2 matches example") {
+        expect("Part 2 example") {
             sampleInput.threeLeastCommon().product() shouldBe 193050
         }
     }
