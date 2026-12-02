@@ -1,6 +1,7 @@
 package lacar.junilu.aoc2026.day02
 
 import io.kotest.core.spec.style.FunSpec
+import io.kotest.datatest.withTests
 import io.kotest.matchers.shouldBe
 import lacar.junilu.readPuzzleText
 
@@ -17,19 +18,26 @@ class Day02FunSpec : FunSpec({
         }
     }
 
-    context("Examples") {
-        test("Part 1 Samples") {
-            Day02("obbvb").traveled() shouldBe 16
-            Day02("roygbv").traveled() shouldBe 11
-            Day02("vbgyor").traveled() shouldBe 30
-            Day02("vvvvvv").traveled() shouldBe 35
+    context("Part 1 Examples") {
+        withTests(
+            ("obbvb" to 16),
+            ("roygbv" to 11),
+            ("vbgyor" to 30),
+            ("vvvvvv" to 35)
+        ) { (program, expectedDistance) ->
+            Day02(program).traveled() shouldBe expectedDistance
         }
+    }
 
-        test("Part 2 Samples") {
-            Day02("rybryb").maxTraveled() shouldBe 32
-            Day02("vrvbvg").maxTraveled() shouldBe 33
-            Day02("groovyyoyo").maxTraveled() shouldBe 55
-            Day02("roygbvroygbvroygbv").maxTraveled() shouldBe 103
+    context("Part 2 Examples") {
+        withTests(
+            ("rybryb" to 32),
+            ("vrvbvg" to 33),
+            ("groovyyoyo" to 55),
+            ("roygbvroygbvroygbv" to 103)
+        )
+        { (program, expectedDistance) ->
+            Day02(program).maxTraveled() shouldBe expectedDistance
         }
     }
 })
