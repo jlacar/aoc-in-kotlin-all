@@ -43,7 +43,7 @@ class Day03FunSpec : FunSpec({
             ).map { it.trimIndent() }
 
             withData(grids) { grid ->
-                Day03(grid.lines()).squareCount() shouldBe 1
+                Day03(grid.lines()).gridAlignedSquares() shouldBe 1
             }
         }
 
@@ -84,7 +84,7 @@ class Day03FunSpec : FunSpec({
             ).map { it.trimIndent() }
 
             withData(grids) { grid ->
-                Day03(grid.lines()).squareCount() shouldBe 2
+                Day03(grid.lines()).gridAlignedSquares() shouldBe 2
             }
         }
 
@@ -100,7 +100,7 @@ class Day03FunSpec : FunSpec({
             )
 
             withData(grids) { grid ->
-                Day03(grid.lines()).squareCount() shouldBe 5
+                Day03(grid.lines()).gridAlignedSquares() shouldBe 5
             }
         }
 
@@ -116,7 +116,7 @@ class Day03FunSpec : FunSpec({
             )
 
             withData(grids) { grid ->
-                Day03(grid.lines()).squareCount() shouldBe 30
+                Day03(grid.lines()).gridAlignedSquares() shouldBe 30
             }
         }
     }
@@ -125,11 +125,11 @@ class Day03FunSpec : FunSpec({
         val grid = readPuzzleLines("aoc2026/day03-gh")
 
         test("Part 1 solution") {
-            Day03(grid).squareCount() shouldBe -1
+            Day03(grid).gridAlignedSquares() shouldBe 400
         }
 
         xtest("Part 2 solution") {
-            Day03(grid).squareCount() shouldBe -1
+            Day03(grid).gridAlignedSquares() shouldBe -1
         }
     }
 })

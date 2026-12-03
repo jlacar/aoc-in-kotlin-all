@@ -4,7 +4,7 @@ class Day03(val grid: List<String>) {
 
     val width = grid.first().length
 
-    fun squareCount(): Int = (2..width).sumOf { squaresWith(it) }
+    fun gridAlignedSquares(): Int = (2..width).sumOf { squaresWith(it) }
 
     private fun squaresWith(size: Int): Int {
         return grid.windowed(size, 1).sumOf {
