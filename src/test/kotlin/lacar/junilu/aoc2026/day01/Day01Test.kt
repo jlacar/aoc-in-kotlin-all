@@ -11,12 +11,12 @@ class Day01Test {
 
     @Test
     fun `Part 1 solution`() {
-        assertEquals(485695285, gitHubInput.threeMostCommon().product())
+        assertEquals(485695285, gitHubInput.threeMostCommon.product())
     }
 
     @Test
     fun `Part 2 solution`() {
-        assertEquals(104035328, gitHubInput.threeLeastCommon().product())
+        assertEquals(104035328, gitHubInput.threeLeastCommon.product())
     }
 
     private val sampleInput = Day01.using("""
@@ -44,11 +44,11 @@ class Day01Test {
 
     @Test
     fun `Part 1 example`() {
-        assertEquals(186276, sampleInput.threeMostCommon().product())
+        assertEquals(186276, sampleInput.threeMostCommon.product())
     }
 
     @Test
     fun `Part 2 example`() {
-        assertEquals(193050, sampleInput.threeLeastCommon().product())
+        assertEquals(193050, sampleInput.threeLeastCommon.product())
     }
 }

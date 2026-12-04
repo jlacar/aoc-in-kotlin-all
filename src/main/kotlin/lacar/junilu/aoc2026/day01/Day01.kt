@@ -18,9 +18,11 @@ class Day01(ids: List<Int>) {
         .sortedBy { it.second }
         .map { it.first }
 
-    fun threeLeastCommon(): List<Int> = idsSortedByOccurrences.take(3)
+    val threeLeastCommon: List<Int>
+        get() = idsSortedByOccurrences.take(3)
 
-    fun threeMostCommon(): List<Int> = idsSortedByOccurrences.takeLast(3)
+    val threeMostCommon: List<Int>
+        get() = idsSortedByOccurrences.takeLast(3)
 
     companion object {
         fun using(input: String) = Day01(input.findInts())

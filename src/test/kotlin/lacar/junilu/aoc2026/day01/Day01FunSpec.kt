@@ -10,11 +10,11 @@ class Day01FunSpec : FunSpec({
         val gitHubInput = Day01.using(readPuzzleText("aoc2026/day01-gh"))
 
         test("Part 1 solution") {
-            gitHubInput.threeMostCommon().product() shouldBe 485695285
+            gitHubInput.threeMostCommon.product() shouldBe 485695285
         }
 
         test("Part 2 solution") {
-            gitHubInput.threeLeastCommon().product() shouldBe 104035328
+            gitHubInput.threeLeastCommon.product() shouldBe 104035328
         }
     }
 
@@ -43,11 +43,11 @@ class Day01FunSpec : FunSpec({
             76""")
 
         test("Part 1 example") {
-            sampleInput.threeMostCommon().product() shouldBe 186276
+            sampleInput.threeMostCommon.product() shouldBe 186276
         }
 
         test("Part 2 example") {
-            sampleInput.threeLeastCommon().product() shouldBe 193050
+            sampleInput.threeLeastCommon.product() shouldBe 193050
         }
     }
 
